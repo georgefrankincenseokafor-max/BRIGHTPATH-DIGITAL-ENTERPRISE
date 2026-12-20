@@ -1,0 +1,22 @@
+{
+  "name": "brightpath-digital-enterprise",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BrightPath Digital Enterprise website and platform",
+  "scripts": {
+    "start": "node server.js",
+    "build": "vite build",
+    "dev": "vite"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.4"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b35">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="robots" content="noindex">
+  <title>Administration | BrightPath</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css?v=20261219">
+  <script src="assets/main.js?v=20261219" defer></script>
+  <script src="assets/admin.js?v=20261219" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><nav class="container nav" aria-label="Administration navigation">
+  <a class="logo" href="index.html"><span class="logo-icon" aria-hidden="true">B</span><span class="logo-text">BrightPath<small> ADMINISTRATION</small></span></a>
+  <div class="nav-links" id="primary-navigation"><a href="index.html">View website</a><a href="auth.html">Email sign in</a><button id="admin-logout" class="nav-button" type="button" hidden>Log out</button></div>
+</nav></header>
+<main id="main">
+  <section class="admin-shell">
+    <div class="admin-login" id="admin-login">
+      <p class="eyebrow">AUTHORISED PERSONNEL</p>
+      <h1>Administrator sign in</h1>
+      <p>Sign in with the configured Super Administrator account.</p>
+      <form id="admin-login-form">
+        <label for="admin-email">Administrator email</label>
+        <input id="admin-email" name="email" type="email" autocomplete="username" required placeholder="administrator@example.com">
+        <label for="admin-password">Password</label>
+        <input id="admin-password" name="password" type="password" autocomplete="current-password" required>
+        <button class="btn primary" type="submit">Open dashboard <span aria-hidden="true">→</span></button>
+        <p id="admin-login-status" role="status"></p>
+        <button class="google-signin" type="button" data-google-signin>Continue with Google</button>
+      </form>
+    </div>
+    <div class="admin-dashboard" id="admin-dashboard" hidden>
+      <aside class="admin-sidebar">
+        <p class="eyebrow eyebrow-light">BRIGHTPATH CENTRAL</p>
+        <nav aria-label="Admin sections"><button class="active" type="button" data-section="overview">Overview</button><button type="button" data-section="orders">Orders</button><button type="button" data-section="customers">Customers</button><button type="button" data-section="tickets">Support</button><button type="button" data-section="activity">Activity</button><button type="button" data-section="services">Services</button><button type="button" data-section="blog">Blog</button><button type="button" data-section="backup">Backups</button></nav>
+      </aside>
+      <div class="admin-main">
+        <header class="admin-main-header"><div><p class="eyebrow">SUPER ADMINISTRATOR</p><h1>Business overview</h1></div><span id="admin-name"></span></header>
+        <section class="admin-metrics">
+          <article><span>Customers</span><strong id="metric-customers">0</strong></article>
+          <article><span>Services</span><strong id="metric-services">0</strong></article>
+          <article><span>All orders</span><strong id="metric-orders">0</strong></article>
+          <article><span>Pending</span><strong id="metric-pending">0</strong></article>
+          <article><span>Open tickets</span><strong id="metric-tickets">0</strong></article>
+        </section>
+        <section class="admin-panels">
+          <article><div class="panel-heading"><h2>Recent orders</h2></div><div id="admin-orders" class="admin-list"></div></article>
+          <article><div class="panel-heading"><h2>New customers</h2></div><div id="admin-customers" class="admin-list"></div></article>
+        </section>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

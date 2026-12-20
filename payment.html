@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b35">
+  <meta name="description" content="Official BrightPath Digital Enterprise bank transfer payment details and payment confirmation instructions.">
+  <meta property="og:title" content="Payment Details | BrightPath Digital Enterprise">
+  <meta property="og:description" content="Official bank transfer instructions for approved BrightPath projects.">
+  <meta property="og:type" content="website">
+  <title>Payment Details | BrightPath Digital Enterprise</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css?v=20261219">
+  <script src="assets/main.js?v=20261219" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><nav class="container nav" aria-label="Main navigation">
+  <a class="logo" href="index.html"><span class="logo-icon" aria-hidden="true">B</span><span class="logo-text">BrightPath<small> DIGITAL ENTERPRISE</small></span></a>
+  <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span><span></span></button>
+  <div class="nav-links" id="primary-navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="portfolio.html">Capabilities</a><a class="nav-button" href="contact.html">Start a project <span aria-hidden="true">↗</span></a></div>
+</nav></header>
+<main id="main">
+  <section class="page-hero page-hero-compact">
+    <div class="container page-hero-content">
+      <p class="eyebrow eyebrow-light">OFFICIAL PAYMENT INFORMATION</p>
+      <h1>Bank transfer details.</h1>
+      <p>Use these details only for an agreed BrightPath project or approved quotation.</p>
+    </div>
+    <div class="page-hero-glow" aria-hidden="true"></div>
+  </section>
+  <section class="section container payment-layout">
+    <div class="payment-details-card">
+      <div class="payment-card-top">
+        <div><p class="eyebrow">BANK TRANSFER</p><h2>Moniepoint MFB</h2></div>
+        <span class="payment-currency">NGN</span>
+      </div>
+      <dl class="bank-details">
+        <div><dt>Account name</dt><dd><span id="account-name">George Frankincense Chukwunonso Okafor</span><button type="button" class="copy-value" data-copy="account-name" aria-label="Copy account name">Copy</button></dd></div>
+        <div><dt>Bank name</dt><dd><span id="bank-name">Moniepoint Microfinance Bank</span><button type="button" class="copy-value" data-copy="bank-name" aria-label="Copy bank name">Copy</button></dd></div>
+        <div><dt>Account number</dt><dd><strong id="account-number">5280883229</strong><button type="button" class="copy-value primary-copy" data-copy="account-number" aria-label="Copy account number">Copy</button></dd></div>
+      </dl>
+      <div class="payment-warning">
+        <strong>Before sending payment</strong>
+        <p>Confirm the recipient name and account number carefully. BrightPath will confirm payment separately before work is recorded as paid. This website does not verify bank transfers automatically.</p>
+      </div>
+    </div>
+    <aside class="payment-guide">
+      <p class="eyebrow">PAYMENT PROCESS</p>
+      <h2>Complete a transfer securely.</h2>
+      <ol>
+        <li><span>1</span><div><strong>Confirm the quote</strong><p>Make sure the project, amount and deliverables have been agreed by BrightPath.</p></div></li>
+        <li><span>2</span><div><strong>Use the official bank details</strong><p>Send the agreed amount using the account information shown here.</p></div></li>
+        <li><span>3</span><div><strong>Save your evidence</strong><p>Keep the bank confirmation and transfer reference for your records.</p></div></li>
+        <li><span>4</span><div><strong>Send confirmation</strong><p>Submit the transfer reference and amount below for manual confirmation.</p></div></li>
+      </ol>
+    </aside>
+  </section>
+  <section class="section container payment-confirm-section">
+    <div class="section-heading">
+      <div><p class="eyebrow">AFTER TRANSFER</p><h2>Send payment confirmation.</h2></div>
+      <p>Submitting this form does not verify or confirm your payment. BrightPath will review the details and follow up by email.</p>
+    </div>
+    <form class="contact-form payment-form" name="brightpath-payment-confirmation" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
+      <input type="hidden" name="form-name" value="brightpath-payment-confirmation">
+      <div class="form-trap" aria-hidden="true"><label>Leave this field empty<input name="bot-field" tabindex="-1" autocomplete="off"></label></div>
+      <div class="form-row">
+        <div><label for="payer-name">Payer name <span>*</span></label><input id="payer-name" name="payer_name" type="text" autocomplete="name" required maxlength="100"></div>
+        <div><label for="payer-email">Email address <span>*</span></label><input id="payer-email" name="payer_email" type="email" autocomplete="email" required maxlength="160"></div>
+      </div>
+      <div class="form-row">
+        <div><label for="payment-reference">Transfer reference <span>*</span></label><input id="payment-reference" name="transfer_reference" type="text" required maxlength="160"></div>
+        <div><label for="payment-amount">Amount sent (NGN) <span>*</span></label><input id="payment-amount" name="amount_ngn" type="number" min="1" step="0.01" required></div>
+      </div>
+      <label for="payment-project">Project or enquiry reference</label>
+      <input id="payment-project" name="project_reference" type="text" maxlength="160" placeholder="Quotation, order or project reference">
+      <label for="payment-note">Additional notes</label>
+      <textarea id="payment-note" name="payment_note" rows="4" maxlength="2000" placeholder="Add anything that helps the review"></textarea>
+      <label class="consent-label"><input type="checkbox" name="confirmation_acknowledgement" value="acknowledged" required><span>I confirm that I am submitting bank transfer details for manual review and understand that this form does not prove or verify payment.</span></label>
+      <button type="submit" class="btn primary">Submit for review <span aria-hidden="true">→</span></button>
+    </form>
+  </section>
+</main>
+<footer class="site-footer"><div class="container footer-grid"><div class="footer-brand"><a class="logo logo-light" href="index.html"><span class="logo-icon" aria-hidden="true">B</span><span class="logo-text">BrightPath<small> DIGITAL ENTERPRISE</small></span></a><p>Digital ideas. Practical solutions. Better possibilities.</p></div><div><h2>Explore</h2><a href="about.html">About</a><a href="services.html">Services</a><a href="contact.html">Contact</a></div><div><h2>Information</h2><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms &amp; conditions</a></div></div><div class="footer-bottom"><div class="container"><span>© <span id="year"></span> BrightPath Digital Enterprise.</span><a href="#main">Back to top ↑</a></div></div></footer>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b35">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Sign in or create a BrightPath Digital Enterprise customer account.">
+  <meta name="robots" content="noindex">
+  <title>Account | BrightPath Digital Enterprise</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css?v=20261219">
+  <script src="assets/main.js?v=20261219-3" defer></script>
+  <script src="assets/auth.js?v=20261219" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="container nav" aria-label="Main navigation">
+    <a class="logo" href="index.html"><span class="logo-icon" aria-hidden="true">B</span><span class="logo-text">BrightPath<small>DIGITAL ENTERPRISE</small></span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span><span></span></button>
+    <div class="nav-links" id="primary-navigation"><a href="index.html">Home</a><a href="services.html">Services</a><a href="support.html">Support</a><a class="nav-button" href="contact.html">Start a project <span aria-hidden="true">↗</span></a></div>
+  </nav>
+</header>
+<main id="main">
+  <section class="auth-page">
+    <div class="auth-shell">
+      <div class="auth-brand-panel">
+        <p class="eyebrow eyebrow-light">BRIGHTPATH ACCOUNT</p>
+        <h1>Your workspace for every project.</h1>
+        <p>Use one account to submit service requests, view project updates and receive account notifications.</p>
+        <ul><li>Secure email and password sign in</li><li>Project requests and status history</li><li>Account notifications</li><li>Support ticket access</li></ul>
+      </div>
+      <div class="auth-card">
+        <div class="auth-tabs" role="tablist" aria-label="Account options">
+          <button type="button" id="signin-tab" class="auth-tab active" data-auth-tab="signin" role="tab" aria-controls="email-signin" aria-selected="true" tabindex="0">Sign in</button>
+          <button type="button" id="signup-tab" class="auth-tab" data-auth-tab="signup" role="tab" aria-controls="email-signup" aria-selected="false" tabindex="-1">Create account</button>
+        </div>
+        <form id="email-signin" class="auth-form" role="tabpanel" aria-labelledby="signin-tab">
+          <h2>Sign in with email</h2>
+          <label for="signin-email">Email address</label>
+          <input id="signin-email" name="email" type="email" autocomplete="username" required maxlength="160" placeholder="you@example.com" autofocus>
+          <label for="signin-password">Password</label>
+          <div class="password-field">
+            <input id="signin-password" name="password" type="password" autocomplete="current-password" required placeholder="Enter your password">
+            <button type="button" class="password-toggle" data-password-toggle="signin-password" aria-label="Show password" aria-pressed="false">Show</button>
+          </div>
+          <button type="submit" class="btn primary auth-submit">Sign in <span aria-hidden="true">→</span></button>
+          <button type="button" class="auth-link" id="forgot-password">Forgot password?</button>
+          <p class="auth-status" role="status"></p>
+        </form>
+        <form id="email-signup" class="auth-form" role="tabpanel" aria-labelledby="signup-tab" hidden>
+          <h2>Create an account</h2>
+          <label for="signup-name">Full name</label>
+          <input id="signup-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="100" placeholder="Your full name">
+          <label for="signup-email">Email address</label>
+          <input id="signup-email" name="email" type="email" autocomplete="username" required maxlength="160" placeholder="you@example.com">
+          <label for="signup-account-type">Account type</label>
+          <select id="signup-account-type" name="accountType" required><option value="client">Client / job poster</option><option value="freelancer">Freelancer</option></select>
+          <label for="signup-password">Password</label>
+          <div class="password-field">
+            <input id="signup-password" name="password" type="password" autocomplete="new-password" required minlength="10" maxlength="128" placeholder="At least 10 characters">
+            <button type="button" class="password-toggle" data-password-toggle="signup-password" aria-label="Show password" aria-pressed="false">Show</button>
+          </div>
+          <div class="password-strength" aria-live="polite"><span></span><small>Use at least 10 characters.</small></div>
+          <label class="auth-consent"><input type="checkbox" name="privacy" required><span>I agree to the <a href="terms.html">Terms</a> and <a href="privacy.html">Privacy Policy</a>.</span></label>
+          <button type="submit" class="btn primary auth-submit">Create account <span aria-hidden="true">→</span></button>
+          <p class="auth-status" role="status"></p>
+        </form>
+        <div class="auth-divider"><span>or</span></div>
+        <button type="button" class="google-signin" data-google-signin>Continue with Google</button>
+        <p class="auth-security">Passwords are protected with server-side password hashing. Sessions are stored in secure HTTP-only cookies.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="footer-bottom"><div class="container"><span>© <span id="year"></span> BrightPath Digital Enterprise.</span><a href="privacy.html">Privacy policy</a></div></div></footer>
+</body>
+</html>

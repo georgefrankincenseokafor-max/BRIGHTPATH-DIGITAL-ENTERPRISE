@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b35">
+  <meta name="description" content="Browse BrightPath community freelancer profiles and digital project opportunities.">
+  <meta name="robots" content="index, follow">
+  <title>Marketplace | BrightPath Digital Enterprise</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css?v=20261219">
+  <script src="assets/main.js?v=20261219" defer></script>
+  <script src="assets/marketplace.js?v=20261219" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><nav class="container nav" aria-label="Main navigation">
+  <a class="logo" href="index.html"><span class="logo-icon" aria-hidden="true">B</span><span class="logo-text">BrightPath<small> DIGITAL ENTERPRISE</small></span></a>
+  <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span><span></span></button>
+  <div class="nav-links" id="primary-navigation"><a href="index.html">Home</a><a href="services.html">Services</a><a href="blog.html">Community blog</a><a href="marketplace.html" aria-current="page">Marketplace</a><a class="nav-button" href="portal.html">My workspace <span aria-hidden="true">↗</span></a></div>
+</nav></header>
+<main id="main">
+  <section class="page-hero page-hero-compact"><div class="container page-hero-content"><p class="eyebrow eyebrow-light">BRIGHTPATH MARKETPLACE</p><h1>Find collaborators. Share your work.</h1><p>Clients can post digital projects, and freelancers can discover opportunities and send proposals. Create a workspace account to participate.</p></div></section>
+  <section class="section container marketplace-section">
+    <div class="marketplace-live"><div><p class="eyebrow">PROJECT OPPORTUNITIES</p><h2>Open jobs from the community</h2></div><span class="live-status"><i></i><span id="market-live-label">Connecting...</span></span></div>
+    <div class="marketplace-filters">
+      <label><span class="sr-only">Search jobs</span><input id="job-search" type="search" placeholder="Search projects or skills"></label>
+      <label><span class="sr-only">Filter job category</span><select id="job-category"><option>All</option><option>Website Development</option><option>Mobile App Development</option><option>Graphic Design</option><option>Logo and Brand Identity</option><option>Video Editing</option><option>Animation and Motion Graphics</option><option>Content Writing</option><option>Copywriting</option><option>Digital Marketing</option><option>Social Media Management</option><option>SEO Optimization</option><option>UI/UX Design</option><option>Data Entry</option><option>Virtual Assistance</option><option>Programming</option><option>Software Development</option><option>Business Consulting</option><option>Presentation Design</option><option>E-commerce Development</option><option>Other Digital Services</option></select></label>
+    </div>
+    <p id="marketplace-status" class="portal-status" role="status"></p>
+    <div id="job-list" class="marketplace-jobs"><p class="muted-status">Loading open jobs...</p></div>
+  </section>
+  <section class="section container marketplace-tools" id="marketplace-tools" hidden>
+    <div id="client-tools" hidden>
+      <div class="marketplace-live"><div><p class="eyebrow">CLIENT WORKSPACE</p><h2>Post a project</h2></div></div>
+      <form class="marketplace-form" id="job-form">
+        <div class="marketplace-form-grid">
+          <div><label for="job-title">Project title</label><input id="job-title" name="title" required minlength="5" maxlength="160"></div>
+          <div><label for="job-form-category">Category</label><select id="job-form-category" name="category" required><option value="">Choose category</option><option>Website Development</option><option>Mobile App Development</option><option>Graphic Design</option><option>Logo and Brand Identity</option><option>Video Editing</option><option>Animation and Motion Graphics</option><option>Content Writing</option><option>Copywriting</option><option>Digital Marketing</option><option>Social Media Management</option><option>SEO Optimization</option><option>UI/UX Design</option><option>Data Entry</option><option>Virtual Assistance</option><option>Programming</option><option>Software Development</option><option>Business Consulting</option><option>Presentation Design</option><option>E-commerce Development</option><option>Other Digital Services</option></select></div>
+          <div><label for="job-budget">Budget (NGN, optional)</label><input id="job-budget" name="budget" type="number" min="1" step="1"></div>
+          <div><label for="job-deadline">Deadline (optional)</label><input id="job-deadline" name="deadline" type="date"></div>
+          <div class="marketplace-form-wide"><label for="job-skills">Required skills</label><input id="job-skills" name="skills" maxlength="500" placeholder="Comma-separated"></div>
+          <div class="marketplace-form-wide"><label for="job-description">Project brief</label><textarea id="job-description" name="description" rows="5" required minlength="20" maxlength="5000"></textarea></div>
+        </div>
+        <button class="btn primary" type="submit">Post job <span aria-hidden="true">→</span></button><p class="portal-status" role="status"></p>
+      </form>
+      <div class="marketplace-live client-jobs-heading"><div><p class="eyebrow">YOUR LISTINGS</p><h2>Jobs and applications</h2></div></div>
+      <div id="my-jobs-list"><p class="muted-status">Loading your job posts...</p></div>
+      <div id="applications-panel" class="application-panel" hidden></div>
+    </div>
+    <div id="freelancer-tools" hidden>
+      <div class="marketplace-live"><div><p class="eyebrow">FREELANCER WORKSPACE</p><h2>Your applications</h2></div></div>
+      <div id="my-applications-list"><p class="muted-status">Loading your applications...</p></div>
+    </div>
+  </section>
+  <section class="section container marketplace-section">
+    <div class="marketplace-live"><div><p class="eyebrow">COMMUNITY PROFILES</p><h2>Meet the people behind the work</h2></div></div>
+    <div class="marketplace-filters">
+      <label><span class="sr-only">Search profiles</span><input id="profile-search" type="search" placeholder="Search people, skills or location"></label>
+      <label><span class="sr-only">Filter profile type</span><select id="profile-type"><option value="">Everyone</option><option value="freelancer">Freelancers</option><option value="client">Clients / job posters</option></select></label>
+    </div>
+    <div id="profile-list" class="profile-directory"><p class="muted-status">Loading community profiles...</p></div>
+  </section>
+  <section class="section container marketplace-disclaimer">
+    <p><strong>Marketplace status:</strong> Job posts, proposals, profiles and portfolios are stored by BrightPath. This version does not process deposits, hold escrow, release project funds, calculate marketplace commissions or process withdrawals. Agree payment terms directly and never treat a job award as proof of payment.</p>
+  </section>
+</main>
+<footer class="site-footer"><div class="footer-bottom"><div class="container"><span>© <span id="year"></span> BrightPath Digital Enterprise.</span><a href="privacy.html">Privacy policy</a></div></div></footer>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b35">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="robots" content="noindex">
+  <title>Customer Portal | BrightPath</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css?v=20261219">
+  <script src="assets/main.js?v=20261219" defer></script>
+  <script src="assets/portal.js?v=20261219-2" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><nav class="container nav" aria-label="Main navigation">
+  <a class="logo" href="index.html"><span class="logo-icon" aria-hidden="true">B</span><span class="logo-text">BrightPath<small> DIGITAL ENTERPRISE</small></span></a>
+  <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span><span></span></button>
+  <div class="nav-links" id="primary-navigation"><a href="index.html">Home</a><a href="services.html">Services</a><a href="contact.html">Contact</a><button class="nav-button portal-logout" type="button" hidden>Log out</button></div>
+</nav></header>
+<main id="main">
+  <section class="page-hero page-hero-compact"><div class="container page-hero-content"><p class="eyebrow eyebrow-light">SECURE CUSTOMER PORTAL</p><h1>Your BrightPath workspace.</h1><p>Manage your profile, showcase portfolio work, submit project requests and contribute community stories.</p></div></section>
+  <section class="section container portal-layout">
+    <div class="portal-auth">
+      <div class="portal-tabs" role="tablist"><button type="button" class="portal-tab active" data-tab="login" role="tab" aria-selected="true">Sign in</button><button type="button" class="portal-tab" data-tab="register" role="tab" aria-selected="false">Create account</button></div>
+      <form class="portal-form" id="login-form">
+        <h2>Welcome back</h2><label for="login-email">Email address</label><input id="login-email" name="email" type="email" autocomplete="username" required>
+        <label for="login-password">Password</label><input id="login-password" name="password" type="password" autocomplete="current-password" required>
+        <button class="btn primary" type="submit">Sign in <span>→</span></button><p class="portal-status" role="status"></p>
+        <button class="google-signin" type="button" data-google-signin>Continue with Google</button>
+      </form>
+      <form class="portal-form" id="register-form" hidden>
+        <h2>Create your account</h2><label for="register-name">Full name</label><input id="register-name" name="name" autocomplete="name" required minlength="2">
+        <label for="register-email">Email address</label><input id="register-email" name="email" type="email" autocomplete="username" required>
+        <label for="register-account-type">Account type</label><select id="register-account-type" name="accountType" required><option value="client">Client / job poster</option><option value="freelancer">Freelancer</option></select>
+        <label for="register-password">Password</label><input id="register-password" name="password" type="password" autocomplete="new-password" minlength="10" required>
+        <button class="btn primary" type="submit">Create account <span>→</span></button><p class="portal-status" role="status"></p>
+      </form>
+    </div>
+    <div class="portal-dashboard" hidden>
+      <div class="portal-welcome"><div><p class="eyebrow">CUSTOMER ACCOUNT</p><h2 id="portal-name">Your workspace</h2></div><span id="portal-role"></span></div>
+      <div class="portal-grid">
+        <form class="portal-order" id="order-form"><h3>Submit a service request</h3><label for="order-details">Project details</label><textarea id="order-details" name="details" rows="5" minlength="10" required placeholder="Describe the service and desired outcome"></textarea><button class="btn primary" type="submit">Submit request <span>→</span></button><p class="portal-status" role="status"></p></form>
+        <div class="portal-orders"><h3>My requests</h3><div id="order-list"><p class="muted-status">Loading recorded requests...</p></div></div>
+      </div>
+      <section class="profile-workspace" aria-labelledby="profile-heading">
+        <div class="workspace-heading"><div><p class="eyebrow">YOUR PUBLIC PROFILE</p><h3 id="profile-heading">Profile and portfolio</h3></div><a class="text-link dark-link" href="marketplace.html">Browse the marketplace <span aria-hidden="true">→</span></a></div>
+        <p class="muted-status">Your display name, profile details and portfolio items are visible to other marketplace visitors. Do not include private contact or payment information.</p>
+        <div class="profile-workspace-grid">
+          <form class="portal-profile-form" id="profile-form">
+            <label for="profile-name">Display name</label><input id="profile-name" name="name" required minlength="2" maxlength="100">
+            <label for="profile-headline">Professional headline</label><input id="profile-headline" name="headline" maxlength="120" placeholder="Web designer, small business owner...">
+            <label for="profile-bio">About you</label><textarea id="profile-bio" name="bio" rows="4" maxlength="1500"></textarea>
+            <label for="profile-location">Location</label><input id="profile-location" name="location" maxlength="120">
+            <label for="profile-skills">Skills or services (comma separated)</label><input id="profile-skills" name="skills" maxlength="500">
+            <button class="btn primary" type="submit">Save profile <span aria-hidden="true">→</span></button><p class="portal-status" role="status"></p>
+          </form>
+          <div class="portfolio-manager">
+            <form class="portal-profile-form" id="portfolio-form">
+              <h4>Add a portfolio item</h4>
+              <label for="portfolio-title">Project title</label><input id="portfolio-title" name="title" required minlength="2" maxlength="120">
+              <label for="portfolio-description">Description</label><textarea id="portfolio-description" name="description" rows="3" maxlength="1000"></textarea>
+              <label for="portfolio-url">Project link (optional)</label><input id="portfolio-url" name="projectUrl" type="url" maxlength="500" placeholder="https://example.com">
+              <button class="btn primary" type="submit">Add to portfolio <span aria-hidden="true">→</span></button><p class="portal-status" role="status"></p>
+            </form>
+            <div class="portfolio-items"><h4>Your portfolio</h4><div id="portfolio-list"><p class="muted-status">Loading portfolio...</p></div></div>
+          </div>
+        </div>
+      </section>
+      <div class="portal-blog-grid" id="community-blog">
+        <form class="portal-blog-form" id="blog-contribute-form">
+          <h3>Write for the BrightPath blog</h3>
+          <label for="blog-title">Story title</label><input id="blog-title" name="title" required minlength="3" maxlength="160" placeholder="A clear, useful title">
+          <label for="blog-category">Category</label><input id="blog-category" name="category" maxlength="80" value="Community">
+          <label for="blog-excerpt">Short excerpt</label><textarea id="blog-excerpt" name="excerpt" rows="3" required minlength="10" maxlength="300"></textarea>
+          <label for="blog-body">Story</label><textarea id="blog-body" name="body" rows="9" required minlength="20"></textarea>
+          <button class="btn primary" type="submit">Submit for review <span>→</span></button>
+          <p class="portal-status" role="status"></p>
+        </form>
+        <div class="portal-blog-list"><h3>My stories</h3><div id="blog-mine-list"><p class="muted-status">Loading your stories...</p></div></div>
+      </div>
+      <div class="portal-notifications"><div class="notifications-heading"><h3>Notifications</h3><button id="mark-notifications-read" type="button">Mark all read</button></div><div id="notification-list"><p class="muted-status">Loading notifications...</p></div></div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="footer-bottom"><div class="container"><span>© <span id="year"></span> BrightPath Digital Enterprise.</span><a href="privacy.html">Privacy policy</a></div></div></footer>
+</body>
+</html>

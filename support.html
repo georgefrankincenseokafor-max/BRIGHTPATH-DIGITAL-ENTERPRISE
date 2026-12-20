@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b35">
+  <meta name="description" content="Submit a support ticket to BrightPath Digital Enterprise or escalate a project enquiry to the team.">
+  <title>Support | BrightPath Digital Enterprise</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css?v=20261219">
+  <script src="assets/main.js?v=20261219" defer></script>
+  <script src="assets/support.js?v=20261219" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><nav class="container nav" aria-label="Main navigation">
+  <a class="logo" href="index.html"><span class="logo-icon" aria-hidden="true">B</span><span class="logo-text">BrightPath<small> DIGITAL ENTERPRISE</small></span></a>
+  <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span><span></span></button>
+  <div class="nav-links" id="primary-navigation"><a href="index.html">Home</a><a href="services.html">Services</a><a href="portal.html">Client portal</a><a class="nav-button" href="contact.html">Start a project <span aria-hidden="true">↗</span></a></div>
+</nav></header>
+<main id="main">
+  <section class="page-hero page-hero-compact"><div class="container page-hero-content"><p class="eyebrow eyebrow-light">CUSTOMER SUPPORT</p><h1>Get help from the BrightPath team.</h1><p>Create a support ticket for a question, active project or account issue.</p></div></section>
+  <section class="section container support-layout">
+    <aside class="support-help"><p class="eyebrow">SUPPORT OPTIONS</p><h2>How can we help?</h2><div class="support-option"><span>01</span><div><strong>General questions</strong><p>Ask about services, quotations and next steps.</p></div></div><div class="support-option"><span>02</span><div><strong>Project support</strong><p>Request help with an approved or active project.</p></div></div><div class="support-option"><span>03</span><div><strong>Human escalation</strong><p>A support ticket is reviewed by the BrightPath team.</p></div></div></aside>
+    <form class="contact-form support-form" id="support-form">
+      <h2>Create a support ticket</h2>
+      <div class="form-row"><div><label for="support-name">Full name <span>*</span></label><input id="support-name" name="name" autocomplete="name" required maxlength="100"></div><div><label for="support-email">Email address <span>*</span></label><input id="support-email" name="email" type="email" autocomplete="email" required maxlength="160"></div></div>
+      <label for="support-subject">Subject <span>*</span></label><input id="support-subject" name="subject" required maxlength="160">
+      <label for="support-message">How can we help? <span>*</span></label><textarea id="support-message" name="message" rows="6" minlength="10" maxlength="4000" required></textarea>
+      <button class="btn primary" type="submit">Submit support ticket <span aria-hidden="true">→</span></button>
+      <p id="support-status" class="portal-status" role="status"></p>
+    </form>
+  </section>
+</main>
+<footer class="site-footer"><div class="footer-bottom"><div class="container"><span>© <span id="year"></span> BrightPath Digital Enterprise.</span><a href="privacy.html">Privacy policy</a></div></div></footer>
+</body>
+</html>
